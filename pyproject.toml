@@ -1,0 +1,20 @@
+[project]
+name = "interpretable-tabular-classification"
+version = "0.1.0"
+description = "Binary classification on an anonymized tabular dataset with hybrid encoding, XGBoost, Bayesian optimization, and SHAP interpretability"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "ipython>=9.6.0",
+    "matplotlib>=3.10.7",
+    "optuna>=4.5.0",
+    "pandas>=2.3.3",
+    "scikit-learn>=1.7.2",
+    "seaborn>=0.13.2",
+    "shap>=0.49.1",
+    "xgboost>=3.0.5",
+]
+
+[[tool.uv.index]]
+url = "https://packages.lmig.com/api/pypi/pypi/simple"
+default = true
